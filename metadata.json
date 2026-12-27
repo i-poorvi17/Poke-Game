@@ -1,0 +1,6 @@
+{
+  "name": "Solis Chronicles",
+  "description": "An original 3D open-world monster-catching RPG set across the interconnected biomes of Solis, featuring 32 collectible 3D creatures, roaming wild AI, turn-based battles, 8 elemental arenas, story quests, dynamic weather, and a day-night cycle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
